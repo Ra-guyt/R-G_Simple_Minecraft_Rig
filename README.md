@@ -9,18 +9,20 @@ Blender5.0での動作確認済み
 ※UnityやVRChat等では使用できません。
 
 
-## 📺 動画資料\
+
+## 📺 動画資料
 各機能の紹介（ローンチ動画）: https://youtu.be/yt6sfJBwQ-o  
 
 使用方法の解説（後日投稿予定）:   
 
 
-## 📜 ライセンス (License)  \
+
+## 📜 ライセンス (License)  
 本データのリグシステムは MITライセンス に基づき配布されます。
 
 This Rig is licensed under the MIT License.
 
-Copyright © 2025 Ra-gu\
+Copyright © 2025 Ra-gu
 
 改変や商用利用など、ライセンス条項に従って自由にご利用いただけますが、クレジットの明記が必要になります。
 
@@ -30,7 +32,8 @@ Copyright © 2025 Ra-gu\
 ・Minecraftのブランドイメージを著しく損なう表現
 
 
-## ⚠️ 免責事項 (Disclaimer)\
+
+## ⚠️ 免責事項 (Disclaimer)
 本作品はファンコンテンツであり、Minecraft公式 (Mojang / Microsoft) とは一切関係ありません。
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG.
