@@ -40,5 +40,5 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG.
 
 本データを使用したことによるトラブルや損害について、製作者は一切の責任を負いません。
 
-## 📅 更新履歴 (Update History)\
+## 📅 更新履歴 (Update History)
 2025/12/25 (v1.0): 配布開始
