@@ -1,4 +1,3 @@
-Minecraft Player Rig for Blender (Simple Edition)
 ご覧いただきありがとうございます！
 
 こちらのリグは必要最低限の機能を備えた、日本語話者向けのシンプルな
